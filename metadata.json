@@ -1,0 +1,6 @@
+{
+  "name": "Relatório Diário de Viagem",
+  "description": "Web application for daily travel report checklists, image uploads, and PDF generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
